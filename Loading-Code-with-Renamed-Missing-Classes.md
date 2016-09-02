@@ -1,0 +1,2 @@
+- create a dummy class with that name
+- manually change all references including class definitions
