@@ -1,0 +1,1 @@
+* Avatar: Saved locally as a .cs file. Can't load in current Squeak or Pharo because B3D is missing in both.
