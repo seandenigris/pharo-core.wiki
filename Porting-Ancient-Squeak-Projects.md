@@ -2,11 +2,14 @@
 
 ##Avatar
 ![](https://farm1.staticflickr.com/418/31912484533_9cce91dfa8_z_d.jpg)
-  * Code: Saved locally as a .cs file.
-  * Issue: Can't load in current Squeak or Pharo because B3D is missing in both.
-  * Last Known Platform: Seems to work well in Squeak 3.6
-  * Loading: World -> Open -> File List; select cs and click "Install"
-  * Entry Point: `AvatarBuilder new openInWorld`
+* Code: Saved locally as a .cs file.
+* Issue: Can't load in current Squeak or Pharo because [B3D](#balloon-3d) is missing in both.
+* Last Known Platform: Seems to work well in Squeak 3.6
+* Loading: World -> Open -> File List; select cs and click "Install"
+* Entry Point: `AvatarBuilder new openInWorld`
+
+##Balloon 3D
+* Fails to load in Squeak 5.1 - Error initializing VRML digit
 
 #Platforms
 
